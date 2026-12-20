@@ -230,14 +230,26 @@ npm run build:client
 
 ## Screenshots & Demo
 
-> Add screenshots or a short Loom/screen recording before submitting:
-> - Login & Demo Workspace (`docs/auth.png`)
-> - Live Overview Dashboard (`docs/overview.png`)
-> - Issues Bulk Triage & Export (`docs/issues.png`)
-> - Alerts & Rules Engine (`docs/alerts.png`)
-> - Releases Impact Chart (`docs/releases.png`)
-> - Projects & Hashed API Keys (`docs/projects.png`)
-> - Ingest Lab & Fingerprint Comparator (`docs/ingest.png`)
+### Login & Demo Workspace
+![Login](docs/auth.png)
+
+### Live Overview Dashboard
+![Overview](docs/overview.png)
+
+### Issues & Bulk Triage
+![Issues](docs/issues.png)
+
+### Alerts & Rules Engine
+![Alerts](docs/alerts.png)
+
+### Releases Impact Chart
+![Releases](docs/releases.png)
+
+### Projects & API Keys
+![Projects](docs/projects.png)
+
+### Ingest Lab & Fingerprint Comparator
+![Ingest Lab](docs/ingest.png)
 
 ---
 
